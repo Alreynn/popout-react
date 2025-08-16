@@ -7,7 +7,7 @@ const Header = () => {
     return (
         <header>
             <b><Link to="/">Popout!</Link></b>
-            <p>X</p>
+            <p>R-X</p>
         </header>
     );
 };
@@ -15,7 +15,6 @@ const Header = () => {
 const App = () => {
     return (
         <BrowserRouter>
-            <Header />
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/chat" element={<Chat />} />
