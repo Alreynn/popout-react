@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'Helvetica';
+    src: url('../fonts/Helvetica.ttf') format('truetype'),
+         url('../fonts/Helvetica-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-kerning: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    background-color: #0D1321; 
+    font-family: Helvetica;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #2F3F55;
+    font-size: 2em;
+    font-family: Helvetica;
+    padding: 12px;
+    padding-left: 16px;
+    width: 100%;
+    z-index: 5;
+    box-sizing: border-box;
+}
+a {
+    color: #F0EBD8;
+    text-decoration: none;
+}
+main {
+    padding: 10px;
+}
+.middle {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.start {
+    display: block;
+    background-color: transparent;
+    margin-top: 4px;
+    color: #F0EBD8;
+    border: 1px solid #F0EBD8;
+    border-radius: 4px;
+    text-align: center;
+    padding: 6px;
+    cursor: pointer;
+}
+.start:active {
+    background-color: #1D2D44;
+}
+p {
+    color: #F0EBD8;
+    text-decoration: none;
+}
