@@ -45,10 +45,9 @@ main {
     margin: 12px auto;
     color: #F0EBD8;
     border: 1px solid #F0EBD8;
-    border-radius: 4px;
+    border-radius: 8px;
     text-align: center;
     padding: 6px;
-    cursor: pointer;
 }
 .start:active {
     background-color: #1D2D44;
