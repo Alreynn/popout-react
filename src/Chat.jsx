@@ -15,7 +15,10 @@ const Chat = () => {
     const [message, setMsg] = useState([]);
     const [isEmpty, setIsEmpty] = useState(false);
     const hasClicked = useRef(false);
-    const SendMsg = (event) => { setTyped(event.target.value) }
+    
+    const SendMsg = (event) => {
+        setTyped(event.target.value)
+    }
     const HandleMsg = () => {
         if (typedMsg.trim() !== '') {
             setMsg([...message, typedMsg]); // I don't understand this one, "why if the 3 dot is deleted, the message won't 'crop'?"
@@ -32,10 +35,6 @@ const Chat = () => {
             }
         }
     }
-    document.addEventListener("scroll", () => {
-        const main = document.querySelector("main");
-        main.classList.add('bottomSpaceout');
-    })
 
     return (
         <>
@@ -48,7 +47,7 @@ const Chat = () => {
                     );
                 })}
             </main>
-            {isEmpty ? <p className="alert">Type out your message first.</p> : ''}
+            {isEmpty ? <p className="alert">Type out messages first before sending.</p> : ''}
             <div className="inputandsend">
                 <textarea className="textInput" value={typedMsg} onChange={SendMsg} placeholder="Type anything..."></textarea>
                 <button className="textSubmit" onClick={HandleMsg}>›</button>

@@ -3,10 +3,17 @@
     80% { opacity: 100% }
     100% { opacity: 0% }
 }
+@keyframes fade-in-up {
+    from { opacity: 0%; transform: translateY(10px) }
+    to { opacity: 100%; transform: translateX(0px) }
+}
 
 * {
     margin: 0;
     padding: 0;
+}
+body {
+    margin-bottom: 50px;
 }
 .messageEncrypt {
     background-color: #1D2D44;
@@ -33,9 +40,7 @@
     padding: 10px;
     border-radius: 0.5em;
     margin-bottom: 10px;
-}
-.bottomSpaceout {
-    padding-bottom: 60px;
+    animation: fade-in-up 0.6s ease-out;
 }
 .alert {
     display: block;
@@ -53,11 +58,9 @@
     animation: fade-out 4.6s ease-out;
 }
 .inputandsend {
-    box-sizing: border-box;
     display: flex;
     justify-content: space-evenly;
-    flex-basis: 100dvw;
-    height: 50px;
+    align-items: flex-end;
     background-color: #0D1321;
     position: fixed;
     bottom: 5px;
@@ -65,7 +68,10 @@
 }
 .textInput {
     width: 90%;
-    font-size: 1.1em;
+    font-size: 1em;
+    min-height: 30px;
+    max-height: 8.25em;
+    field-sizing: content;
     background-color: #1D2D44;
     font-family: Sans-Serif;
     color: #F0EBD8;
@@ -75,12 +81,17 @@
     border: none;
     outline: none;
 }
-.textInput::placeholder { color: #F0EBD8; opacity: 50% }
+.textInput::placeholder {
+    color: #F0EBD8;
+    opacity: 50%
+}
 .textSubmit {
     display: grid;
     justify-content: center;
     align-items: center;
+    place-items: bottom;
     aspect-ratio: 1;
+    height: 50px;
     width: auto;
     border-radius: 100%;
     background-color: #3E5C76;
@@ -104,5 +115,8 @@
         width: 60%;
         left: 20%;
         right: 20%;
+    }
+    .textInput {
+        max-height: 15.25em;
     }
 }
